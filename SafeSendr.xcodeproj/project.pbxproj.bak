@@ -1,0 +1,739 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		516A7E9C2EE1D4B600B8FF00 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7E9B2EE1D4B600B8FF00 /* FirebaseAuth */; };
+		516A7E9E2EE1D4B600B8FF00 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7E9D2EE1D4B600B8FF00 /* FirebaseCore */; };
+		516A7EA02EE1D4B600B8FF00 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7E9F2EE1D4B600B8FF00 /* FirebaseDatabase */; };
+		516A7EA22EE1D4B600B8FF00 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EA12EE1D4B600B8FF00 /* FirebaseFirestore */; };
+		516A7EA42EE1D4B600B8FF00 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EA32EE1D4B600B8FF00 /* FirebaseFunctions */; };
+		516A7EA62EE1D4B600B8FF00 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EA52EE1D4B600B8FF00 /* FirebaseStorage */; };
+		516A7EB32EE3002100B8FF00 /* Stripe in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EB22EE3002100B8FF00 /* Stripe */; };
+		516A7EB52EE3002100B8FF00 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EB42EE3002100B8FF00 /* StripeApplePay */; };
+		516A7EB72EE3002100B8FF00 /* StripeCardScan in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EB62EE3002100B8FF00 /* StripeCardScan */; };
+		516A7EB92EE3002100B8FF00 /* StripeConnect in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EB82EE3002100B8FF00 /* StripeConnect */; };
+		516A7EBB2EE3002100B8FF00 /* StripeFinancialConnections in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EBA2EE3002100B8FF00 /* StripeFinancialConnections */; };
+		516A7EBD2EE3002100B8FF00 /* StripeIdentity in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EBC2EE3002100B8FF00 /* StripeIdentity */; };
+		516A7EBF2EE3002100B8FF00 /* StripeIssuing in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EBE2EE3002100B8FF00 /* StripeIssuing */; };
+		516A7EC12EE3002100B8FF00 /* StripePaymentSheet in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EC02EE3002100B8FF00 /* StripePaymentSheet */; };
+		516A7EC32EE3002100B8FF00 /* StripePayments in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EC22EE3002100B8FF00 /* StripePayments */; };
+		516A7EC52EE3002100B8FF00 /* StripePaymentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = 516A7EC42EE3002100B8FF00 /* StripePaymentsUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		51FD4FEB2EE074F6008B3790 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51FD4FD52EE074F4008B3790 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51FD4FDC2EE074F4008B3790;
+			remoteInfo = HCASend;
+		};
+		51FD4FF52EE074F6008B3790 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51FD4FD52EE074F4008B3790 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51FD4FDC2EE074F4008B3790;
+			remoteInfo = HCASend;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		51FD4FDD2EE074F4008B3790 /* HCASend.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HCASend.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51FD4FEA2EE074F6008B3790 /* HCASendTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HCASendTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51FD4FF42EE074F6008B3790 /* HCASendUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HCASendUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		51FD50132EE0C742008B3790 /* Exceptions for "HCASend" folder in "HCASend" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 51FD4FDC2EE074F4008B3790 /* HCASend */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		51FD4FDF2EE074F4008B3790 /* HCASend */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				51FD50132EE0C742008B3790 /* Exceptions for "HCASend" folder in "HCASend" target */,
+			);
+			path = HCASend;
+			sourceTree = "<group>";
+		};
+		51FD4FED2EE074F6008B3790 /* HCASendTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HCASendTests;
+			sourceTree = "<group>";
+		};
+		51FD4FF72EE074F6008B3790 /* HCASendUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HCASendUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51FD4FDA2EE074F4008B3790 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				516A7EC32EE3002100B8FF00 /* StripePayments in Frameworks */,
+				516A7EB72EE3002100B8FF00 /* StripeCardScan in Frameworks */,
+				516A7EB32EE3002100B8FF00 /* Stripe in Frameworks */,
+				516A7EBF2EE3002100B8FF00 /* StripeIssuing in Frameworks */,
+				516A7EB52EE3002100B8FF00 /* StripeApplePay in Frameworks */,
+				516A7EC12EE3002100B8FF00 /* StripePaymentSheet in Frameworks */,
+				516A7EC52EE3002100B8FF00 /* StripePaymentsUI in Frameworks */,
+				516A7EBD2EE3002100B8FF00 /* StripeIdentity in Frameworks */,
+				516A7EBB2EE3002100B8FF00 /* StripeFinancialConnections in Frameworks */,
+				516A7EA02EE1D4B600B8FF00 /* FirebaseDatabase in Frameworks */,
+				516A7EB92EE3002100B8FF00 /* StripeConnect in Frameworks */,
+				516A7EA22EE1D4B600B8FF00 /* FirebaseFirestore in Frameworks */,
+				516A7EA42EE1D4B600B8FF00 /* FirebaseFunctions in Frameworks */,
+				516A7E9E2EE1D4B600B8FF00 /* FirebaseCore in Frameworks */,
+				516A7E9C2EE1D4B600B8FF00 /* FirebaseAuth in Frameworks */,
+				516A7EA62EE1D4B600B8FF00 /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FE72EE074F6008B3790 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FF12EE074F6008B3790 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		51FD4FD42EE074F4008B3790 = {
+			isa = PBXGroup;
+			children = (
+				51FD4FDF2EE074F4008B3790 /* HCASend */,
+				51FD4FED2EE074F6008B3790 /* HCASendTests */,
+				51FD4FF72EE074F6008B3790 /* HCASendUITests */,
+				51FD4FDE2EE074F4008B3790 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		51FD4FDE2EE074F4008B3790 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51FD4FDD2EE074F4008B3790 /* HCASend.app */,
+				51FD4FEA2EE074F6008B3790 /* HCASendTests.xctest */,
+				51FD4FF42EE074F6008B3790 /* HCASendUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51FD4FDC2EE074F4008B3790 /* HCASend */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51FD4FFE2EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASend" */;
+			buildPhases = (
+				51FD4FD92EE074F4008B3790 /* Sources */,
+				51FD4FDA2EE074F4008B3790 /* Frameworks */,
+				51FD4FDB2EE074F4008B3790 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				51FD4FDF2EE074F4008B3790 /* HCASend */,
+			);
+			name = HCASend;
+			packageProductDependencies = (
+				516A7E9B2EE1D4B600B8FF00 /* FirebaseAuth */,
+				516A7E9D2EE1D4B600B8FF00 /* FirebaseCore */,
+				516A7E9F2EE1D4B600B8FF00 /* FirebaseDatabase */,
+				516A7EA12EE1D4B600B8FF00 /* FirebaseFirestore */,
+				516A7EA32EE1D4B600B8FF00 /* FirebaseFunctions */,
+				516A7EA52EE1D4B600B8FF00 /* FirebaseStorage */,
+				516A7EB22EE3002100B8FF00 /* Stripe */,
+				516A7EB42EE3002100B8FF00 /* StripeApplePay */,
+				516A7EB62EE3002100B8FF00 /* StripeCardScan */,
+				516A7EB82EE3002100B8FF00 /* StripeConnect */,
+				516A7EBA2EE3002100B8FF00 /* StripeFinancialConnections */,
+				516A7EBC2EE3002100B8FF00 /* StripeIdentity */,
+				516A7EBE2EE3002100B8FF00 /* StripeIssuing */,
+				516A7EC02EE3002100B8FF00 /* StripePaymentSheet */,
+				516A7EC22EE3002100B8FF00 /* StripePayments */,
+				516A7EC42EE3002100B8FF00 /* StripePaymentsUI */,
+			);
+			productName = HCASend;
+			productReference = 51FD4FDD2EE074F4008B3790 /* HCASend.app */;
+			productType = "com.apple.product-type.application";
+		};
+		51FD4FE92EE074F6008B3790 /* HCASendTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51FD50012EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASendTests" */;
+			buildPhases = (
+				51FD4FE62EE074F6008B3790 /* Sources */,
+				51FD4FE72EE074F6008B3790 /* Frameworks */,
+				51FD4FE82EE074F6008B3790 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51FD4FEC2EE074F6008B3790 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				51FD4FED2EE074F6008B3790 /* HCASendTests */,
+			);
+			name = HCASendTests;
+			packageProductDependencies = (
+			);
+			productName = HCASendTests;
+			productReference = 51FD4FEA2EE074F6008B3790 /* HCASendTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		51FD4FF32EE074F6008B3790 /* HCASendUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51FD50042EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASendUITests" */;
+			buildPhases = (
+				51FD4FF02EE074F6008B3790 /* Sources */,
+				51FD4FF12EE074F6008B3790 /* Frameworks */,
+				51FD4FF22EE074F6008B3790 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51FD4FF62EE074F6008B3790 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				51FD4FF72EE074F6008B3790 /* HCASendUITests */,
+			);
+			name = HCASendUITests;
+			packageProductDependencies = (
+			);
+			productName = HCASendUITests;
+			productReference = 51FD4FF42EE074F6008B3790 /* HCASendUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		51FD4FD52EE074F4008B3790 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					51FD4FDC2EE074F4008B3790 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					51FD4FE92EE074F6008B3790 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 51FD4FDC2EE074F4008B3790;
+					};
+					51FD4FF32EE074F6008B3790 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 51FD4FDC2EE074F4008B3790;
+					};
+				};
+			};
+			buildConfigurationList = 51FD4FD82EE074F4008B3790 /* Build configuration list for PBXProject "HCASend" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 51FD4FD42EE074F4008B3790;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 51FD4FDE2EE074F4008B3790 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				51FD4FDC2EE074F4008B3790 /* HCASend */,
+				51FD4FE92EE074F6008B3790 /* HCASendTests */,
+				51FD4FF32EE074F6008B3790 /* HCASendUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51FD4FDB2EE074F4008B3790 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FE82EE074F6008B3790 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FF22EE074F6008B3790 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		51FD4FD92EE074F4008B3790 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FE62EE074F6008B3790 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51FD4FF02EE074F6008B3790 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		51FD4FEC2EE074F6008B3790 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51FD4FDC2EE074F4008B3790 /* HCASend */;
+			targetProxy = 51FD4FEB2EE074F6008B3790 /* PBXContainerItemProxy */;
+		};
+		51FD4FF62EE074F6008B3790 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51FD4FDC2EE074F4008B3790 /* HCASend */;
+			targetProxy = 51FD4FF52EE074F6008B3790 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		51FD4FFC2EE074F6008B3790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		51FD4FFD2EE074F6008B3790 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		51FD4FFF2EE074F6008B3790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HCASend/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HCA Send";
+				INFOPLIST_KEY_NSCameraUsageDescription = "we use this for proper user usability";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		51FD50002EE074F6008B3790 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HCASend/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HCA Send";
+				INFOPLIST_KEY_NSCameraUsageDescription = "we use this for proper user usability";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		51FD50022EE074F6008B3790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASendTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HCASend.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HCASend";
+			};
+			name = Debug;
+		};
+		51FD50032EE074F6008B3790 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASendTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HCASend.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HCASend";
+			};
+			name = Release;
+		};
+		51FD50052EE074F6008B3790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASendUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HCASend;
+			};
+			name = Debug;
+		};
+		51FD50062EE074F6008B3790 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6JD9RHU2TB;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hardcoreamature.HCASendUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HCASend;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		51FD4FD82EE074F4008B3790 /* Build configuration list for PBXProject "HCASend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51FD4FFC2EE074F6008B3790 /* Debug */,
+				51FD4FFD2EE074F6008B3790 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51FD4FFE2EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51FD4FFF2EE074F6008B3790 /* Debug */,
+				51FD50002EE074F6008B3790 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51FD50012EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASendTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51FD50022EE074F6008B3790 /* Debug */,
+				51FD50032EE074F6008B3790 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51FD50042EE074F6008B3790 /* Build configuration list for PBXNativeTarget "HCASendUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51FD50052EE074F6008B3790 /* Debug */,
+				51FD50062EE074F6008B3790 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+		516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stripe/stripe-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 25.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		516A7E9B2EE1D4B600B8FF00 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		516A7E9D2EE1D4B600B8FF00 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		516A7E9F2EE1D4B600B8FF00 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		516A7EA12EE1D4B600B8FF00 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		516A7EA32EE1D4B600B8FF00 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		516A7EA52EE1D4B600B8FF00 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7E9A2EE1D4B600B8FF00 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		516A7EB22EE3002100B8FF00 /* Stripe */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = Stripe;
+		};
+		516A7EB42EE3002100B8FF00 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+		516A7EB62EE3002100B8FF00 /* StripeCardScan */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeCardScan;
+		};
+		516A7EB82EE3002100B8FF00 /* StripeConnect */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeConnect;
+		};
+		516A7EBA2EE3002100B8FF00 /* StripeFinancialConnections */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeFinancialConnections;
+		};
+		516A7EBC2EE3002100B8FF00 /* StripeIdentity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeIdentity;
+		};
+		516A7EBE2EE3002100B8FF00 /* StripeIssuing */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeIssuing;
+		};
+		516A7EC02EE3002100B8FF00 /* StripePaymentSheet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentSheet;
+		};
+		516A7EC22EE3002100B8FF00 /* StripePayments */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePayments;
+		};
+		516A7EC42EE3002100B8FF00 /* StripePaymentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 516A7EB12EE3002100B8FF00 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentsUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 51FD4FD52EE074F4008B3790 /* Project object */;
+}

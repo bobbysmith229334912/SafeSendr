@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "budgetcalculator-139f1",
+    "staging": "safesendr-cc801"
+  },
+  "targets": {},
+  "etags": {}
+}

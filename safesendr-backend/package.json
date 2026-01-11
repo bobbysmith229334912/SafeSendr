@@ -1,0 +1,27 @@
+{
+  "name": "safesendr-backend",
+  "version": "1.0.0",
+  "description": "SafeSendr Firebase Functions backend",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "build": "echo \"No build step\"",
+    "lint": "echo \"No lint\"",
+    "test": "echo \"No tests\"",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^4.9.0",
+    "stripe": "^20.0.0"
+  },
+  "private": true,
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
